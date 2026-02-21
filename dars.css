@@ -1,0 +1,35 @@
+*{
+     margin: 0; /* margin padding bu css boshlanngich codelari bizni saytimiz har tarafini 0 qilib beradi */
+    padding: 0;
+     box-sizing: border-box; /* borderni ichiga kirgizadi */
+}
+
+div{
+    width: 400px;
+    height: 400px;
+    background-color: blue;
+    margin: 100px auto;
+    border: 59px solid red;
+    box-sizing: border-box;
+}
+
+.cart{
+    width: 500px;/*uzunlik*/
+    height: 500px;/*balandlik*/
+    background-color: red;/*orqa fon rangi*/
+    color: white;/*text rangi*/
+    font-size: 22px;/*text olchami*/
+    font-family: cursive;/*matini font turi*/
+
+    margin: 20px;/*margin tashqarisidan surish uchun*/
+    margin-left: 100px;/*margin-left chapdan onga surish uchun*/
+    margin-right: 100px;/*margin-right  ongadan chapga surish uchun*/
+    margin-top: 200px;/*margin-top tepadan pasga*/
+    margin-bottom: 200px;/*margin-bottom pastdan tepaga surish uchun*/
+
+    padding: 20px;/*paddig ichidan surish uchun*/
+    padding-left: 100px;/*padding-left chapdan onga surish uchun*/
+    padding-right: 100px;/*padding-right  ongadan chapga surish uchun*/
+    padding-top: 200px;/*padding-top tepadan pasga*/
+    padding-bottom: 200px;/*padding-bottom pastdan tepaga surish uchun*/
+}
